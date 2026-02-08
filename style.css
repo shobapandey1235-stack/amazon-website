@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    border: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    background-color: #0f1111;
+    height: 80px;
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+}
+.name{
+    margin-left: 0;
+    font-family: cursive;
+}
+
+.nav-logo{
+    height: 70px;
+    width: 120px;
+    margin-left: 30px;
+
+}
+
+.logo{
+    background-image: url("./Food\ logo.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70px;
+    width: 100%;
+    
+}
+
+
+
+.border:hover{
+    transform: scale(1.1);
+}
+
+.first{
+    color: #cccccc;
+    margin-left: 15px;
+    font-size: 1rem;
+}
+
+.second{
+    color: white;
+    font-size: 1.5rem;
+    margin-left: 15px;
+}
+
+.address{
+    border: 3px solid black;
+  
+    align-items: center;
+}
+
+.address:hover{
+    border: 1px solid white;
+}
+
+.search{
+    display: flex;
+    background-color: none;
+    width: 620px;
+    justify-content: space-evenly;
+    border: none;
+
+}
+.select{
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    height: 50px;
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border: none;
+}
+.input{
+    width: 550px;
+    font-size: 1rem;
+    border: none;
+}
+
+button{
+    font-size: 0.85rem;
+    border: none;
+}
+
+.hello{
+    color: #cccccc;
+    font-size: 1rem;
+}
+.account{
+    font-size: 1.5rem;
+}
+
+
+
+.sign{
+    font-size: 1.5rem;
+    color: #f9f8f8;
+      border: 3px solid black;
+}
+
+
+.sign:hover{
+    border: 1px solid white;
+}
+.return{
+    color: #cccccc;
+    font-size: 1rem;
+}
+
+.search:hover{
+    border: 1px solid orange;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.cart{
+    color: white;
+    font-size: 1.5rem;
+}
+.cart:hover{
+    border: 1px solid white;
+    height: 60px;
+}
+
+.panel{
+    height: 50px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.options p{
+    display: inline; 
+    margin-left: 15px;
+}
+
+.options{
+    width: 70%;
+    font-size: 0.9rem;
+}
+
+.deals{
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.all:hover{
+    border: 1px solid white;
+}
+
+.today:hover{
+      border: 1px solid white;
+}
+
+.Customer:hover{
+      border: 1px solid white;
+}
+
+.register:hover{
+      border: 1px solid white;
+}
+
+.sell:hover{
+      border: 1px solid white;
+}
+
+.gift:hover{
+      border: 1px solid white;
+}
+
+.deals:hover{
+      border: 1px solid white;
+}
+
+.hero-section{
+    background-image: url("banners.jpg");
+    height: 380px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.message{
+    color: rgb(11, 11, 11);
+    background-color: white;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    width: 98%;
+    margin-bottom: 25px;
+}
+
+.message a{
+    color: #007185;
+    text-decoration: none;
+}
+
+.shop{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e7e3e2;
+}
+
+.box{
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+}
+
+
+.box1-image{
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+}
+
+.box1content{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.box1content p:hover{
+    color:#007185;
+    text-decoration: underline;
+}
+footer{
+    margin-top: 12px;
+}
+
+.Foot1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    font-size: 0.85rem;
+}
+
+.Foot1:hover{
+    text-decoration: underline;
+}
+
+.Foot2{
+    background-color: #222f3d;
+    color: white;
+    height: 400px ;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+ul{
+    margin-top: 50px;
+}
+
+ul p{
+    font-size: 1.2rem;
+}
+
+ul p:hover{
+    text-decoration: underline;
+}
+
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    color: #dddddd;
+}
+
+ul a:hover{
+    text-decoration: underline;
+}
+
+.Foot3{
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid rgb(186, 179, 179);
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo2{
+    background-image: url("amazon\ logo.jpg");
+    background-size: cover;
+    height: 70px;
+    width: 140px;
+}
+
+.box1content:hover{
+    transform: scale(0.8);
+}
